@@ -26,7 +26,7 @@ Given:
 **Load Current ($I_L$):**
 $$I_L = \frac{V_Z}{R_{Load}} = \frac{4.7\text{ V}}{10\text{ k}\Omega} = 0.47\text{ mA}$$
 
-To guarantee the Zener diode remains in breakdown ($I_Z \ge 10\text{ mA}$) even at the lowest input voltage ($V_{in,\min} = 7\text{ V}$):
+To keep the Zener diode operating in breakdown ($I_Z \ge 10\text{ mA}$) at the lowest input voltage ($V_{in,\min} = 7\text{ V}$):
 $$R_s = \frac{V_{in,\min} - V_Z}{I_{Z,\min} + I_L} = \frac{7\text{ V} - 4.7\text{ V}}{10\text{ mA} + 0.47\text{ mA}} = \frac{2.3\text{ V}}{10.47\text{ mA}} \approx 219.68\ \Omega$$
 
 * **Standard Calibrated Value Selected:** $220\ \Omega$ (1/4 W through-hole)
@@ -37,9 +37,9 @@ Using $P_{R_s} = \frac{(V_{in} - V_Z)^2}{R_s}$ across all test voltages for $R_s
 
 | Input Voltage ($V_{in}$) | Voltage Drop ($V_{in} - V_Z$) | Series Current ($I_s$) | Calculated Power ($P_{R_s}$) | Rating Margin ($0.25\text{ W}$ Max) |
 | :--- | :---: | :---: | :---: | :---: |
-| **7 V** | $2.3\text{ V}$ | $10.47\text{ mA}$ | $0.0241\text{ W}$ ($24.1\text{ mW}$) | Safe (9.6% of limit) |
-| **8 V** | $3.3\text{ V}$ | $15.02\text{ mA}$ | $0.0496\text{ W}$ ($49.6\text{ mW}$) | Safe (19.8% of limit) |
-| **10 V** | $5.3\text{ V}$ | $24.13\text{ mA}$ | $0.1279\text{ W}$ ($127.9\text{ mW}$) | Safe (51.2% of limit) |
+| **7 V** | $2.3\text{ V}$ | $10.47\text{ mA}$ | $24.0\text{ mW}$ | Safe (9.6% of limit) |
+| **8 V** | $3.3\text{ V}$ | $15.02\text{ mA}$ | $49.5\text{ mW}$ | Safe (19.8% of limit) |
+| **10 V** | $5.3\text{ V}$ | $24.13\text{ mA}$ | $127.7\text{ mW}$ | Safe (51.1% of limit) |
 
 ---
 
@@ -54,18 +54,18 @@ All schematic symbols were mapped to physical **Through-Hole (TH)** footprints p
 
 ## Experimental Results & Verification
 
-The physical circuit was soldered onto a protoboard and tested with a bench DC power supply and Digital Multimeter (DMM). All output voltages fell well within the required **4.4 V – 5.0 V** regulation band.
+The physical circuit was soldered onto a protoboard and tested with a bench DC power supply and Digital Multimeter (DMM). All simulated and measured output voltages fell well within the required **4.4 V – 5.0 V** regulation band.
 
-| Parameter | Theoretical / Design | Multisim Simulation | Hardware Measurement |
+| Parameter | Calculation / Design | Multisim Simulation | Hardware Measurement |
 | :--- | :---: | :---: | :---: |
 | **$R_{Load}$** | $10\text{ k}\Omega$ | $10\text{ k}\Omega$ | $9.8547\text{ k}\Omega$ |
 | **$R_s$** | $219.68\ \Omega$ | $220\ \Omega$ | $218.14\ \Omega$ |
-| **$P_{R_s}$ @ 7 V Input** | $24.1\text{ mW}$ | *Add Sim Value* | $26.85\text{ mW}$ |
-| **$P_{R_s}$ @ 8 V Input** | $49.6\text{ mW}$ | *Add Sim Value* | $51.20\text{ mW}$ |
-| **$P_{R_s}$ @ 10 V Input** | $127.9\text{ mW}$ | *Add Sim Value* | $126.45\text{ mW}$ |
-| **$V_{out}$ @ 7 V Input** | $4.700\text{ V}$ | *Add Sim Value* | **$4.580\text{ V}$** |
-| **$V_{out}$ @ 8 V Input** | $4.700\text{ V}$ | *Add Sim Value* | **$4.658\text{ V}$** |
-| **$V_{out}$ @ 10 V Input** | $4.700\text{ V}$ | *Add Sim Value* | **$4.748\text{ V}$** |
+| **$P_{R_s}$ for 7 V Input** | $24.0\text{ mW}$ | $24.5\text{ mW}$ | $26.85\text{ mW}$ |
+| **$P_{R_s}$ for 8 V Input** | $49.5\text{ mW}$ | $49.8\text{ mW}$ | $51.20\text{ mW}$ |
+| **$P_{R_s}$ for 10 V Input** | $127.7\text{ mW}$ | $127\text{ mW}$ | $126.45\text{ mW}$ |
+| **Output Voltage for 7 V Input** | N/A (Target $4.7\text{ V}$) | **$4.68\text{ V}$** | **$4.580\text{ V}$** |
+| **Output Voltage for 8 V Input** | N/A (Target $4.7\text{ V}$) | **$4.69\text{ V}$** | **$4.658\text{ V}$** |
+| **Output Voltage for 10 V Input** | N/A (Target $4.7\text{ V}$) | **$4.71\text{ V}$** | **$4.748\text{ V}$** |
 
 ---
 
