@@ -69,14 +69,6 @@ The physical circuit was soldered onto a protoboard and tested with a bench DC p
 
 ---
 
-## Visual Documentation
-*(Upload your images to an `images/` folder in this repository to render them below)*
-
-* **Multisim Schematic & Probe Simulation:** `images/multisim_schematic.png`
-* **Ultiboard 2-Layer PCB Layout:** `images/ultiboard_pcb_layout.png`
-* **Soldered Protoboard Hardware:** `images/protoboard_prototype.jpg`
-
----
 
 ## Repository Structure
 ```text
