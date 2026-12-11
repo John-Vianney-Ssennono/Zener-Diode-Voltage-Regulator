@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Hardware-Verified%20%26%20Tested-brightgreen)
 
 ## Overview
-This repository contains the theoretical design calculations, NI Multisim simulation files, NI Ultiboard 2-layer PCB layout, and physical hardware test results for a **4.7 V Zener Diode Shunt Voltage Regulator** developed for **ECE 3773 (Electrical/Computer Engineering Circuits Lab)** at the University of Oklahoma.
+This repository contains the theoretical design calculations, NI Multisim simulation files, NI Ultiboard 2-layer PCB layout, and physical hardware test results for a **4.7 V Zener Diode Shunt Voltage Regulator**
 
 The objective of this project is to maintain a stable output voltage within **4.4 V to 5.0 V** across a $10\text{ k}\Omega$ load while the unregulated DC input fluctuates between **7 V, 8 V, and 10 V**, keeping series resistor power dissipation safely below the **0.25 W** component rating.
 
