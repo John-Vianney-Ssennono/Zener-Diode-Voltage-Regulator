@@ -78,6 +78,4 @@ The physical circuit was soldered onto a protoboard and tested with a bench DC p
 │   ├── multisim_schematic.png      # Simulation schematic with voltage & watt probes
 │   ├── ultiboard_pcb_layout.png    # Routed PCB layout (< 3" x 3")
 │   └── protoboard_prototype.jpg    # Soldered physical circuit
-├── docs/
-│   └── ECE_3773_PCB_Report.pdf     # Formal lab report submission
 └── README.md
