@@ -1,6 +1,5 @@
 # 4.7V Zener Diode Voltage Regulator — PCB Design & Hardware Prototype
 
-![Course](https://img.shields.io/badge/Course-ECE%203773%20Circuits%20Lab-crimson)
 ![Tools](https://img.shields.io/badge/EDA-NI%20Multisim%20%26%20Ultiboard-blue)
 ![Status](https://img.shields.io/badge/Hardware-Verified%20%26%20Tested-brightgreen)
 
